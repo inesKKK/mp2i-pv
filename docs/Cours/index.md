@@ -148,3 +148,21 @@
 #### 15 octobre 2026
 
 * mot-clef `typedef` en `C`
+
+### novembre
+
+#### 2 novembre 2026
+
+* étude de la complexité temporelle du tri fusion; code : [tri_fusion.c](code/tri_fusion.c)
+* introduction à `OCaml` : immuabilité, expressions
+* compilation et exécution `OCaml` : `OCamlc`, `OCamlopt`, REPL
+* types primitifs `OCaml`
+* définitions de variables
+* expressions conditionnelles
+
+#### 4 novembre 2026
+
+* expressions `let` et portée
+* annotation de types
+* fonctions anonymes
+* fonctions permettant de passer d'un type à un autre
