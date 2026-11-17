@@ -166,3 +166,20 @@
 * annotation de types
 * fonctions anonymes
 * fonctions permettant de passer d'un type à un autre
+
+
+#### 9 novembre 2026
+
+* définition d'une fonction
+* sémantiques dynamique et statique des fonctions
+* curryfication
+* fonctions récursives; code : [factorielle.ml](code/factorielle.ml) /
+  [pair_impair.ml](code/pair_impair.ml) / [compte.ml](code/compte.ml)
+  / [compte_rt.ml](code/compte_rt.ml)
+* polymorphisme
+
+#### 16 novembre 2026
+
+* constructeur de liste (`::`), listes littérales; code : [longue_liste.ml](code/longue_liste.ml)
+* filtrage par motifs de listes
+* fonctionnement du filtrage

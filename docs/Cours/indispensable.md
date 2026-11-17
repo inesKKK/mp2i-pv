@@ -105,3 +105,8 @@ Des [conseils pour apprendre un cours](https://www.youtube.com/watch?v=RVB3PBPxM
 * être capable d'écrire une expression conditionnelle et une
   expression let
 * savoir écrire et appliquer une fonction anonyme
+* savoir définir une fonction
+* savoir définir une fonction récursive
+* savoir utiliser des fonctions partielles
+* savoir manipuler des listes
+* savoir utiliser un filtrage par motifs
