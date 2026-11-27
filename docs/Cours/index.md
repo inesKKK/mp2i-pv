@@ -183,3 +183,23 @@
 * constructeur de liste (`::`), listes littérales; code : [longue_liste.ml](code/longue_liste.ml)
 * filtrage par motifs de listes
 * fonctionnement du filtrage
+
+#### 18 novembre 2026
+
+* filtrage profond, disjonction de motif
+* exemples filtrage par motifs de listes; code :
+  [pattern_matching.ml](code/pattern_matching.ml)
+* types algébriques: types énumérés sans valeur; code : [mois.ml](code/mois.ml)
+* portée des constructeurs des types énumérés
+
+#### 23 novembre 2026
+
+* motifs de filtrage pour les types énumérés
+* enregistrements et leurs motifs
+
+#### 25 novembre 2-26
+
+* $n$-uplets et leurs motifs
+* types énumérés embarquant des données
+* motifs de filtrage des types énumérés embarquant des données;
+  code : [figure.ml](code/figure.ml) / [liste_entiers_flottants.ml](code/liste_entiers_flottants.ml)

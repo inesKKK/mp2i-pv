@@ -110,3 +110,7 @@ Des [conseils pour apprendre un cours](https://www.youtube.com/watch?v=RVB3PBPxM
 * savoir utiliser des fonctions partielles
 * savoir manipuler des listes
 * savoir utiliser un filtrage par motifs
+* savoir fabriquer de nouveaux typee algébriques et les utiliser
+  (union sans ou avec données, enregistrements, $n$-uplets, types
+  paramétrés, types récursifs)
+* connaître l'existence du type `option` et savoir l'utiliser
