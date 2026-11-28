@@ -12,7 +12,7 @@
 * [tp6](TP06_tableaux_multidimensionnels/tp_tableaux_multidimensionnels.md) : tableaux multidimensionnels
 * [tp7](TP07_drapeaux_structures/tp_drapeaux.md) : types structurés
 * [tp8](TP08_Listes_chainees/tp_listes_chainees.md) : listes chaînées et gestion de la mémoire
-* tp9 : [site pour OCaml](http://vps-ff29e1ab.vps.ovh.net/)
+* tp9 à tp11 : [site pour OCaml](https://mp2i.learnocaml-pv.fr/)
 
 # Liens utiles
 
