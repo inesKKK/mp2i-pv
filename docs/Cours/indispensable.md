@@ -114,3 +114,8 @@ Des [conseils pour apprendre un cours](https://www.youtube.com/watch?v=RVB3PBPxM
   (union sans ou avec données, enregistrements, $n$-uplets, types
   paramétrés, types récursifs)
 * connaître l'existence du type `option` et savoir l'utiliser
+
+### Structures de données
+* connaître l'interface et savoir implémenter en `C` et en `OCaml` :
+  des tableaux de taille variable (seulement en `C` pour l'instant),
+  des piles et des files

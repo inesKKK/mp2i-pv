@@ -197,9 +197,31 @@
 * motifs de filtrage pour les types énumérés
 * enregistrements et leurs motifs
 
-#### 25 novembre 2-26
+#### 25 novembre 2026
 
 * $n$-uplets et leurs motifs
 * types énumérés embarquant des données
 * motifs de filtrage des types énumérés embarquant des données;
   code : [figure.ml](code/figure.ml) / [liste_entiers_flottants.ml](code/liste_entiers_flottants.ml)
+
+#### 30 novembre 2026
+
+* début des structures de données
+* interface des tableaux de taille variable; code :
+  [vartab.h](code/vartab.h) /
+  [main_tableaux_de_taille_variable.c](code/main_tableaux_de_taille_variable.c)
+  /
+  [tableaux_de_taille_variable.h](code/tableaux_de_taille_variable.h)
+  / [tableaux_de_taille_variable.c](code/tableaux_de_taille_variable.c)
+* interface des piles; code : [stack.h](code/stack.h) / [main_stack.c](code/main_stack.c) / [stack_array.h](code/stack_array.h) / [stack_array.c](code/stack_array.c) / [stack_list.h](code/stack_list.h) / [stack_list.c](code/stack_list.c)
+
+### décembre
+
+#### 2 décembre 2026
+
+* exemple d'utilisation de pile : calculatrice en polonaise inverse;
+  code : [polonaise.ml](code/polonaise.ml)
+* interface d'une file; code : [queue.h](code/queue.h) /
+  [main_queue.c](code/main_queue.c) /
+  [queue_list.h](code/queue_list.h) /
+  [queue_list.c](code/queue_list.c)
